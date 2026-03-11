@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=https://golangci-lint.run/jsonschema/golangci.jsonschema.json
+#
+version: '2'
+
+linters:
+  enable-all: true
+  disable:
+    - exhaustruct
+    - revive
+linters-settings:
+  depguard:
+    rules:
+      main:
+        allow:
+          - "$gostd"
+          - "github.com/tvanriel/middleware"
+        
+
